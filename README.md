@@ -6,12 +6,12 @@ Projet d'analyse end-to-end d'un dataset réel de 100 000+ commandes e-commerce 
 
 Analyser les données de la marketplace brésilienne Olist pour répondre à des questions business clés :
 
-- 💰 Quel est le chiffre d'affaires total ?
-- 📈 Les ventes augmentent-elles avec le temps ?
-- 🏆 Quels produits se vendent le mieux ?
-- 😊 Les clients sont-ils satisfaits ?
-- ⏱ Les livraisons sont-elles rapides ?
-- 🌍 D'où viennent les clients ?
+- Quel est le chiffre d'affaires total ?
+- Les ventes augmentent-elles avec le temps ?
+- Quels produits se vendent le mieux ?
+- Les clients sont-ils satisfaits ?
+- Les livraisons sont-elles rapides ?
+- D'où viennent les clients ?
 
 ## KPIs découverts (Phase 1)
 
@@ -56,9 +56,9 @@ Une fois téléchargé, placer les 9 fichiers CSV dans un dossier `data/raw/`.
 
 ## Phases du projet
 
-- ✅ **Phase 1** – Exploration des 9 fichiers CSV
-- 🔄 **Phase 2** – Nettoyage et transformation des données (En cours)
-- ⏳ **Phase 3** – Dashboard Power BI
+- **Phase 1** – Exploration des 9 fichiers CSV
+- **Phase 2** – Nettoyage et transformation des données (En cours)
+- **Phase 3** – Dashboard Power BI
 
 ## Auteur
 
